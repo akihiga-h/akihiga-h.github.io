@@ -1,0 +1,154 @@
+/* akihiga-h のアプリのサイト共通スタイル。アプリと同じ和モダンの配色（生成り・墨・藍・朱・金茶）にそろえる */
+
+:root {
+  --paper: #f4efe6;
+  --paper-dark: #e9e2d3;
+  --ink: #2b2b30;
+  --ink-soft: #5a5a60;
+  --indigo: #2b4a6f;
+  --indigo-deep: #1d3450;
+  --vermillion: #bf4341;
+  --gold: #b9973f;
+  --tile: #fdfaf3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+  line-height: 1.8;
+  -webkit-text-size-adjust: 100%;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+  font-weight: 600;
+  color: var(--indigo-deep);
+  line-height: 1.4;
+}
+
+h1 {
+  font-size: 1.9rem;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+h2 {
+  font-size: 1.35rem;
+  margin: 40px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid rgba(185, 151, 63, 0.6);
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin: 24px 0 6px;
+}
+
+p,
+ul,
+ol {
+  margin: 0 0 12px;
+}
+
+a {
+  color: var(--indigo);
+}
+
+.lead {
+  color: var(--ink-soft);
+  margin-bottom: 4px;
+}
+
+.lang-switch {
+  font-size: 0.9rem;
+  margin: 8px 0 24px;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.app-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 22%;
+  box-shadow: 0 2px 8px rgba(43, 43, 48, 0.18);
+  flex-shrink: 0;
+}
+
+.card {
+  background: var(--tile);
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin: 16px 0;
+  box-shadow: 0 1px 4px rgba(43, 43, 48, 0.08);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.note {
+  background: var(--paper-dark);
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+
+.button {
+  display: inline-block;
+  background: var(--indigo);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 10px;
+  margin: 8px 0;
+}
+
+.button:hover {
+  background: var(--indigo-deep);
+}
+
+.lang-section {
+  margin-top: 56px;
+  padding-top: 8px;
+  border-top: 1px solid var(--paper-dark);
+}
+
+dl.faq dt {
+  font-weight: 600;
+  margin-top: 16px;
+}
+
+dl.faq dd {
+  margin: 4px 0 0;
+}
+
+footer {
+  margin-top: 64px;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+footer a {
+  color: var(--ink-soft);
+}
