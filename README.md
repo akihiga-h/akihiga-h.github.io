@@ -10,13 +10,18 @@ GitHub Pages で https://akihiga-h.github.io/ として公開しています。
 ├── index.html                 # トップ（アプリ一覧・お問い合わせ・運営者）
 ├── assets/
 │   ├── style.css              # 共通スタイル（アプリと同じ和モダンの配色）
-│   └── tenpuzzle-icon.png     # テンパズルのアイコン（256px）
-└── tenpuzzle/
-    ├── index.html             # テンパズルのサポート（遊び方・よくある質問・お問い合わせ）
-    └── privacy/index.html     # テンパズルのプライバシーポリシー
+│   ├── tenpuzzle-icon.png     # テンパズルのアイコン（256px）
+│   └── sapuriban-icon.png     # サプリ番のアイコン（256px）
+├── tenpuzzle/
+│   ├── index.html             # テンパズルのサポート（遊び方・よくある質問・お問い合わせ）
+│   └── privacy/index.html     # テンパズルのプライバシーポリシー
+└── sapuriban/
+    ├── index.html             # サプリ番のサポート（使い方・よくある質問・お問い合わせ）
+    └── privacy/index.html     # サプリ番のプライバシーポリシー
 ```
 
-ページはすべて日本語と英語の併記です（英語はページ下部の `#en`）。
+トップとテンパズルのページは日本語と英語の併記です（英語はページ下部の `#en`）。
+サプリ番はアプリが日本語だけなので、ページも日本語だけです。
 
 ## アプリを追加するとき
 
